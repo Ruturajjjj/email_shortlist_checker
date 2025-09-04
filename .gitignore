@@ -1,0 +1,11 @@
+# Python runtime files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+
+# --- CRITICAL: DO NOT COMMIT CREDENTIALS ---
+credentials/token.json
+credentials/credentials.json

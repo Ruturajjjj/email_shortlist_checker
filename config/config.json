@@ -1,0 +1,20 @@
+{
+  "user_details": {
+    "name": "Ruturaj Bhoite",
+    "roll_number": "22BHI10027"
+  },
+  "search_columns": {
+    "name_columns": ["Student Name", "Name", "Full Name", "Candidate Name"],
+    "roll_no_columns": ["Reg No.", "Reg. No", "Registration Number", "ID", "Registration No."]
+  },
+  "gmail_labels": {
+    "shortlisted": "shortlisted",
+    "not_shortlisted": "not shortlisted"
+  },
+  "gmail_api": {
+    "scopes": ["https://www.googleapis.com/auth/gmail.modify"],
+    "credentials_path": "credentials/credentials.json",
+    "token_path": "credentials/token.json"
+  },
+  "check_interval_seconds": 300
+}
